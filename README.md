@@ -1,4 +1,4 @@
-# Transformer 从零实现 · 代码教程（经典版）
+# Transformer 从零实现 · 代码教程
 
 逐模块、可运行地实现《Attention is All You Need》(Vaswani et al., 2017) 的完整
 Encoder–Decoder Transformer。**代码为主**：每个文件聚焦一个模块，都能单独运行看
